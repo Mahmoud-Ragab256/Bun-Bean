@@ -1,0 +1,119 @@
+generator client {
+ provider = "prisma-client-js"
+}
+datasource db {
+ provider = "postgresql"
+ url = env("DATABASE_URL")
+}
+enum Status {
+ pending
+ confirmed
+ preparing
+ ready
+ dispatched
+ completed
+ cancelled
+}
+enum Method {
+ pickup
+ delivery
+}
+model Admin {
+ id String @id @default(cuid())
+ email String @unique
+ hash String
+ role String @default("admin")
+ sessions Session[]
+}
+model Session {
+ digest String @id
+ adminId String
+ admin Admin @relation(fields:[adminId],references:[id])
+ expires DateTime
+}
+model Restaurant {
+ id Int @id @default(1)
+ phone String
+ address String
+ map String @default("")
+ timezone String @default("Africa/Cairo")
+ publicUrl String
+ paused Boolean @default(false)
+}
+model Hours {
+ day Int @id
+ start Int
+ end Int
+}
+model Zone {
+ id String @id
+ name String
+ fee Int
+ active Boolean @default(true)
+}
+model Category {
+ id String @id
+ name String
+ position Int
+ products Product[]
+}
+model Product {
+ id String @id @default(cuid())
+ slug String @unique
+ name String
+ description String
+ image String
+ price Int
+ available Boolean @default(true)
+ featured Boolean @default(false)
+ archived Boolean @default(false)
+ categoryId String
+ category Category @relation(fields:[categoryId],references:[id])
+ variants Variant[]
+ addons Addon[]
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+}
+model Variant {
+ id String @id @default(cuid())
+ name String
+ price Int
+ productId String
+ product Product @relation(fields:[productId],references:[id],onDelete:Cascade)
+}
+model Addon {
+ id String @id @default(cuid())
+ name String
+ price Int
+ products Product[]
+}
+model Order {
+ id String @id @default(cuid())
+ token String @unique
+ key String @unique
+ reference String @unique
+ name String
+ phone String
+ address String
+ zone String
+ note String
+ method Method
+ status Status @default(pending)
+ reason String @default("")
+ fee Int
+ total Int
+ items OrderItem[]
+ createdAt DateTime @default(now())
+ updatedAt DateTime @updatedAt
+ @@index([createdAt,status])
+}
+model OrderItem {
+ id String @id @default(cuid())
+ orderId String
+ order Order @relation(fields:[orderId],references:[id])
+ name String
+ options String
+ note String
+ unit Int
+ quantity Int
+}
