@@ -7,11 +7,13 @@ import { rateLimit } from "express-rate-limit";
 import { OrdersModule } from "./orders";
 import { AdminModule } from "./admin";
 import { menuImages } from "./menu-images";
+import { catalogOnly, previewMenu } from "./preview";
 import { DatabaseErrors } from "./database-errors";
 import { db, include, restaurant } from "./store";
 @Controller("menu")
 class Menu {
   @Get() async menu() {
+    if (catalogOnly) return previewMenu();
     const [products, categories] = await Promise.all([
       db.product.findMany({
         where: { archived: false },
@@ -38,6 +40,23 @@ class App {}
 async function start() {
   const app = await NestFactory.create(App);
   app.setGlobalPrefix("api");
+  if (catalogOnly)
+    app.use(
+      "/api",
+      (
+        req: import("express").Request,
+        res: import("express").Response,
+        next: import("express").NextFunction,
+      ) => {
+        if (req.method === "GET" && ["/menu", "/restaurant"].includes(req.path))
+          return next();
+        res
+          .status(503)
+          .json({
+            message: "المنيو متاح للتصفح. استقبال الطلبات متوقف مؤقتاً.",
+          });
+      },
+    );
   app.useGlobalFilters(new DatabaseErrors());
   app.enableCors({ origin: process.env.WEB_ORIGIN, credentials: true });
   app.use("/api/orders", rateLimit({ windowMs: 60000, limit: 100 }));

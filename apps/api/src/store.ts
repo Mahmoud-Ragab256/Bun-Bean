@@ -1,8 +1,14 @@
 import { PrismaClient } from "@prisma/client";
 import { BadRequestException, ConflictException } from "@nestjs/common";
-export const db = new PrismaClient();
+import { catalogOnly, previewRestaurant } from "./preview";
+const databaseUrl =
+  process.env.DATABASE_URL ||
+  process.env.POSTGRES_PRISMA_URL ||
+  process.env.POSTGRES_URL;
+export const db = new PrismaClient({ datasourceUrl: databaseUrl });
 export const include = { variants: true, addons: true };
 export async function restaurant() {
+  if (catalogOnly) return previewRestaurant();
   const [settings, hours, zones] = await Promise.all([
     db.restaurant.findUniqueOrThrow({ where: { id: 1 } }),
     db.hours.findMany({ orderBy: { day: "asc" } }),
