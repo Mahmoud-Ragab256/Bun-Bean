@@ -78,6 +78,38 @@ try {
   await page.locator("header nav").getByText("المنيو").click();
   await page.getByRole("button", { name: "برجر", exact: true }).click();
   await checkCategoryLayout(".menu-categories");
+  for (const width of [320, 390, 768, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 900 });
+    const geometry = await page.locator(".cards").evaluate((grid) => {
+      const rows = new Map();
+      for (const card of grid.children) {
+        const { top, bottom } = card.getBoundingClientRect();
+        const price = card
+          .querySelector(".card-price")
+          .getBoundingClientRect().bottom;
+        const previous = rows.get(top);
+        if (
+          previous &&
+          (Math.abs(previous.bottom - bottom) > 1 ||
+            Math.abs(previous.price - price) > 1)
+        )
+          return false;
+        rows.set(top, { bottom, price });
+      }
+      return document.documentElement.scrollWidth <= innerWidth;
+    });
+    assert.ok(geometry, "Cards and prices align at " + width + "px");
+    await checkCategoryLayout(".menu-categories");
+  }
+  await page.emulateMedia({ reducedMotion: "reduce" });
+  assert.equal(
+    await page.evaluate(
+      () => getComputedStyle(document.documentElement).scrollBehavior,
+    ),
+    "auto",
+  );
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await page.setViewportSize({ width: 390, height: 900 });
   await page.getByPlaceholder("ابحث باسم الصنف").fill("مشروم");
   await page.waitForFunction(
     () => document.querySelectorAll(".card").length === 1,

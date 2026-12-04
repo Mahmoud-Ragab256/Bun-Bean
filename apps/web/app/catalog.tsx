@@ -28,10 +28,20 @@ const en: Record<string, string> = {
   wraps: "WRAPS & TACOS",
   tea: "TEA",
 };
-export function Photo({ src, alt }: { src: string; alt: string }) {
+export function Photo({
+  src,
+  alt,
+  lazy = false,
+}: {
+  src: string;
+  alt: string;
+  lazy?: boolean;
+}) {
   return (
     <img
       src={src}
+      loading={lazy ? "lazy" : "eager"}
+      decoding="async"
       alt={alt}
       onError={(e) => {
         e.currentTarget.onerror = null;
@@ -43,17 +53,19 @@ export function Photo({ src, alt }: { src: string; alt: string }) {
 export function Cards({ products }: { products: Product[] }) {
   return (
     <div className="cards">
-      {products.map((p) => (
+      {products.map((p, index) => (
         <Link className="card" key={p.id} href={"/menu/" + p.slug}>
           <div className="cardimg">
-            <Photo src={p.image} alt={p.name} />
+            <Photo src={p.image} alt={p.name} lazy={index >= 4} />
           </div>
-          <div>
+          <div className="card-body">
             <small>{en[p.categoryId]}</small>
             <h3>{p.name}</h3>
             <p>{p.description}</p>
-            <strong>{p.available ? money(p.price) : "غير متاح"}</strong>
-            <ArrowUpLeft size={18} />
+            <div className="card-price">
+              <strong>{p.available ? money(p.price) : "غير متاح"}</strong>
+              <ArrowUpLeft size={18} aria-hidden="true" />
+            </div>
           </div>
         </Link>
       ))}
@@ -182,7 +194,7 @@ export function MenuPage() {
         />
         {search && <button onClick={() => find("")}>مسح</button>}
       </label>
-      <div className="tabs menu-categories">
+      <div className="menu-categories" role="group" aria-label="تصنيفات المنيو">
         {[{ id: "", name: "الكل" }, ...(m.data?.categories || [])].map((c) => (
           <button
             aria-pressed={cat === c.id}
