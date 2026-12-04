@@ -35,6 +35,8 @@ import {
   IsTimeZone,
   IsUrl,
   ArrayMaxSize,
+  ArrayMinSize,
+  Equals,
 } from "class-validator";
 import { Type } from "class-transformer";
 import { Request, Response } from "express";
@@ -149,8 +151,8 @@ class Update {
 }
 class Hour {
   @IsInt() @Min(0) @Max(6) day!: number;
-  @IsInt() @Min(0) @Max(1439) start!: number;
-  @IsInt() @Min(0) @Max(1440) end!: number;
+  @Equals(0) start!: number;
+  @Equals(1440) end!: number;
 }
 class Zone {
   @IsString() id!: string;
@@ -171,6 +173,7 @@ class Config {
   publicUrl!: string;
   @IsBoolean() paused!: boolean;
   @IsArray()
+  @ArrayMinSize(7)
   @ArrayMaxSize(7)
   @ValidateNested({ each: true })
   @Type(() => Hour)

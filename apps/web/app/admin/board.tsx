@@ -1,10 +1,12 @@
 "use client";
+
 import { useEffect, useState } from "react";
 import Link from "next/link";
 import QR from "qrcode";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   api,
+  hoursSummary,
   useMenu,
   useConfig,
   Product,
@@ -230,6 +232,12 @@ function Inputs({
   return (
     <>
       {Object.entries(data).map(([k, v]) => {
+        if (k === "hours")
+          return (
+            <p key={k}>
+              {labels[k]} · {hoursSummary}
+            </p>
+          );
         const put = (x: Fields[string]) => update({ ...data, [k]: x });
         if (Array.isArray(v)) {
           return (
@@ -264,9 +272,7 @@ function Inputs({
                           fee: 0,
                           active: true,
                         }
-                      : k === "hours"
-                        ? { day: 0, start: 0, end: 1440 }
-                        : { name: "", price: 0 },
+                      : { name: "", price: 0 },
                   ])
                 }
               >

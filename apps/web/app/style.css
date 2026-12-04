@@ -267,11 +267,13 @@ small,
   font-weight: 700;
 }
 .categories {
-  display: grid;
-  grid-template-columns: repeat(7, minmax(0, 1fr));
+  display: flex;
+  flex-wrap: wrap;
   gap: 14px;
 }
 .categories a {
+  flex: 0 0 calc((100% - 56px) / 5);
+  min-width: 0;
   background: var(--warm);
   border-radius: 16px;
   overflow: hidden;
@@ -474,12 +476,9 @@ button:active,
   .cards {
     grid-template-columns: repeat(2, 1fr);
   }
-  .categories {
-    display: flex;
-    overflow: auto;
-  }
+
   .categories a {
-    min-width: 116px;
+    flex-basis: calc((100% - 28px) / 3);
   }
   .hamb {
     display: block;
@@ -683,9 +682,14 @@ button:active,
 .zone-list strong {
   white-space: nowrap;
 }
-@media (min-width: 801px) {
-  .categories {
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+.menu-categories {
+  flex-wrap: wrap;
+  overflow: visible;
+  gap: 8px;
+}
+@media (max-width: 380px) {
+  .categories a {
+    flex-basis: calc((100% - 14px) / 2);
   }
 }
 @media (max-width: 700px) {

@@ -34,6 +34,19 @@ page.on("console", (e) => {
   if (e.type() === "error") errors.push(e.text() + " " + e.location().url);
 });
 await mkdir(".local/screens", { recursive: true });
+async function checkCategoryLayout(selector) {
+  const group = page.locator(selector);
+  const layout = await group.evaluate((el) => ({
+    wrap: getComputedStyle(el).flexWrap,
+    overflow: el.scrollWidth - el.clientWidth,
+    rows: new Set(
+      Array.from(el.children, (child) => child.getBoundingClientRect().top),
+    ).size,
+  }));
+  assert.equal(layout.wrap, "wrap");
+  assert.ok(layout.overflow <= 1);
+  assert.ok(layout.rows > 1);
+}
 try {
   await page.goto("/");
   await page.locator(".categories a").first().waitFor();
@@ -45,6 +58,7 @@ try {
   await page.locator(".skip").blur();
   for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: 900 });
+    await checkCategoryLayout(".categories");
     assert.equal(await page.locator("html").getAttribute("dir"), "rtl");
     assert.ok(
       await page.evaluate(
@@ -63,6 +77,7 @@ try {
   await page.getByRole("button", { name: "قائمة التنقل" }).click();
   await page.locator("header nav").getByText("المنيو").click();
   await page.getByRole("button", { name: "برجر", exact: true }).click();
+  await checkCategoryLayout(".menu-categories");
   await page.getByPlaceholder("ابحث باسم الصنف").fill("مشروم");
   await page.waitForFunction(
     () => document.querySelectorAll(".card").length === 1,

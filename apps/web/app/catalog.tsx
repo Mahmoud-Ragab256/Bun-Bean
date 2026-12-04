@@ -10,7 +10,7 @@ import {
   MapPin,
   Clock3,
 } from "lucide-react";
-import { useMenu, useConfig, Product, money, todayHours } from "./data";
+import { useMenu, useConfig, Product, money, hoursSummary } from "./data";
 const en: Record<string, string> = {
   burgers: "BURGERS",
   sandwich: "SANDWICHES",
@@ -148,7 +148,7 @@ export function Home() {
         <p>برجر على الشواية، بيتزا من الفرن، وقهوة نطحنها مع كل طلب.</p>
         <p>
           <MapPin size={16} /> {r?.address} ·{" "}
-          <Link href="/contact">{r ? todayHours(r) : "مواعيد الفرع"}</Link>
+          <Link href="/contact">{hoursSummary}</Link>
         </p>
         <Link className="btn" href="/menu">
           اطلب دلوقتي ←
@@ -182,7 +182,7 @@ export function MenuPage() {
         />
         {search && <button onClick={() => find("")}>مسح</button>}
       </label>
-      <div className="tabs">
+      <div className="tabs menu-categories">
         {[{ id: "", name: "الكل" }, ...(m.data?.categories || [])].map((c) => (
           <button
             aria-pressed={cat === c.id}
@@ -228,34 +228,7 @@ export function Contact() {
         <h3>
           <Clock3 /> مواعيد العمل
         </h3>
-        {r?.hours.map((h) => (
-          <p key={h.day}>
-            {
-              [
-                "الأحد",
-                "الإثنين",
-                "الثلاثاء",
-                "الأربعاء",
-                "الخميس",
-                "الجمعة",
-                "السبت",
-              ][h.day]
-            }{" "}
-            ·{" "}
-            {h.start === 0 && h.end === 1440
-              ? "٢٤ ساعة"
-              : h.start === h.end
-                ? "مغلق"
-                : [h.start, h.end]
-                    .map(
-                      (n) =>
-                        Math.floor(n / 60) +
-                        ":" +
-                        String(n % 60).padStart(2, "0"),
-                    )
-                    .join(" – ")}
-          </p>
-        ))}
+        <p>{hoursSummary}</p>
         <h3>مناطق التوصيل</h3>
         <ul className="zone-list">
           {r?.zones

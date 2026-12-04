@@ -1,6 +1,6 @@
 # Bun & Bean
 
-An Arabic RTL restaurant and café portfolio application. Guests can customize a meal, order for pickup or delivery, and follow its status. Staff manage orders, products, categories, delivery fees, branch hours and the menu QR code.
+An Arabic RTL restaurant and café portfolio application. Guests can customize a meal, order for pickup or delivery, and follow its status. Staff manage orders, products, categories, delivery fees and the menu QR code.
 
 ## Run locally
 
@@ -27,7 +27,7 @@ Open [the storefront](http://localhost:3000), [staff login](http://localhost:300
 
 - Brand colors, spacing and responsive layouts live in `apps/web/app/style.css`. Homepage copy and category previews live in `apps/web/app/catalog.tsx`.
 - The demo catalog in `apps/api/prisma/menu.json` contains 90 products across 15 categories. Initial branch settings and 10 Cairo delivery zones are in `apps/api/prisma/seed.ts`.
-- Edit live settings at `/admin/settings`. Opening times use minutes after midnight. Equal start and end times close that day. An earlier end time carries into the next day. The seed opens the demo all day. The configured public URL determines the downloadable menu QR.
+- Edit live settings at `/admin/settings`. The restaurant operates 24/7. Staff can temporarily pause new orders. The configured public URL determines the downloadable menu QR.
 - Staff select photographs from the local library in `apps/web/public/food`. Product-specific Wikimedia Commons credits and license links are published at `/photo-credits`. The original category photographs use the [Unsplash License](https://unsplash.com/license).
 - Configure `API_URL` before building Next.js. For deployment, provide PostgreSQL, HTTPS, an exact `WEB_ORIGIN`, and `NODE_ENV=production` for the API's Secure session cookie. Serve browser API requests through the frontend's same-origin rewrite. Development seeding requires explicit credentials.
 
