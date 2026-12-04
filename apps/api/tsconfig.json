@@ -5,6 +5,7 @@
     "outDir": "dist",
     "rootDir": ".",
     "strict": true,
+    "resolveJsonModule": true,
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
     "esModuleInterop": true,

@@ -26,9 +26,9 @@ Open [the storefront](http://localhost:3000), [staff login](http://localhost:300
 ## Configuration
 
 - Brand colors, spacing and responsive layouts live in `apps/web/app/style.css`. Homepage copy and category previews live in `apps/web/app/catalog.tsx`.
-- The development menu and initial branch settings live in `apps/api/prisma/seed.ts`. The 18 products, seven categories, branch contact details and delivery zones are demo data.
+- The demo catalog in `apps/api/prisma/menu.json` contains 90 products across 15 categories. Initial branch settings and 10 Cairo delivery zones are in `apps/api/prisma/seed.ts`.
 - Edit live settings at `/admin/settings`. Opening times use minutes after midnight. Equal start and end times close that day. An earlier end time carries into the next day. The seed opens the demo all day. The configured public URL determines the downloadable menu QR.
-- Staff select product images from the local photo library in `apps/web/public/food`. The photographs come from Unsplash under the [Unsplash License](https://unsplash.com/license).
+- Staff select photographs from the local library in `apps/web/public/food`. Product-specific Wikimedia Commons credits and license links are published at `/photo-credits`. The original category photographs use the [Unsplash License](https://unsplash.com/license).
 - Configure `API_URL` before building Next.js. For deployment, provide PostgreSQL, HTTPS, an exact `WEB_ORIGIN`, and `NODE_ENV=production` for the API's Secure session cookie. Serve browser API requests through the frontend's same-origin rewrite. Development seeding requires explicit credentials.
 
 ## Verify and build

@@ -75,6 +75,7 @@ function Frame({ children }: { children: React.ReactNode }) {
         </span>
         <Link href="/contact">{r ? todayHours(r) : "مواعيد العمل"}</Link>
         <Link href="/menu">المنيو</Link>
+        <Link href="/photo-credits">مصادر الصور</Link>
         <small>مشروع تجريبي</small>
       </footer>
     </>

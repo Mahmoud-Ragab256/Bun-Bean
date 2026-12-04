@@ -105,7 +105,12 @@ export async function api<T>(
 export function useMenu() {
   return useQuery({
     queryKey: ["menu"],
-    queryFn: () => api<{ products: Product[]; categories: Category[] }>("menu"),
+    queryFn: () =>
+      api<{
+        products: Product[];
+        categories: Category[];
+        images: { path: string; name: string }[];
+      }>("menu"),
   });
 }
 export function useConfig() {

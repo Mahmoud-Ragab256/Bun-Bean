@@ -220,10 +220,12 @@ function Inputs({
   data,
   update,
   categories,
+  images = [],
 }: {
   data: Fields;
   update: (v: Fields) => void;
   categories: Category[];
+  images?: { path: string; name: string }[];
 }) {
   return (
     <>
@@ -277,15 +279,7 @@ function Inputs({
           k === "categoryId"
             ? categories.map((c) => [c.id, c.name])
             : k === "image"
-              ? [
-                  "burgers",
-                  "sandwich",
-                  "pizza",
-                  "sides",
-                  "coffee",
-                  "cold",
-                  "sweets",
-                ].map((x) => ["/food/" + x + ".jpg", x])
+              ? images.map((x) => [x.path, x.name])
               : null;
         return (
           <label key={k}>
@@ -396,6 +390,7 @@ function Editor({ kind }: { kind: string }) {
           </label>
         )}
         <Inputs
+          images={menu.data?.images}
           data={data}
           update={set}
           categories={menu.data?.categories || []}

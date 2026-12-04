@@ -1,3 +1,4 @@
+import { menuImages } from "./menu-images";
 import {
   Body,
   Controller,
@@ -120,7 +121,7 @@ class Option {
 class Product extends Option {
   @Matches(/^[a-z0-9-]{1,80}$/) slug!: string;
   @IsString() @MaxLength(600) description!: string;
-  @Matches(/^\/food\/(burgers|pizza|coffee|cold|sweets|sides|sandwich)\.jpg$/)
+  @IsIn(menuImages.map((image) => image.path))
   image!: string;
   @IsString() categoryId!: string;
   @IsBoolean() available!: boolean;

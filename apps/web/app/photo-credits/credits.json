@@ -1,0 +1,902 @@
+[
+  {
+    "slug": "bakery-1",
+    "name": "كرواسون زبدة",
+    "title": "Croissant with jam and butter - Little Miss Piggies.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Croissant_with_jam_and_butter_-_Little_Miss_Piggies.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "bakery-2",
+    "name": "بان أو شوكولا",
+    "title": "Pain au chocolat Luc Viatour.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pain_au_chocolat_Luc_Viatour.jpg",
+    "author": "Luc Viatour",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "bakery-3",
+    "name": "رول قرفة",
+    "title": "Rollo de canela (Cinnamon roll).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rollo_de_canela_(Cinnamon_roll).jpg",
+    "author": "Horacio Cambeiro",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "bakery-4",
+    "name": "بريتزل",
+    "title": "Flavored soft pretzels.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flavored_soft_pretzels.jpg",
+    "author": "jlwelsh",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "bakery-5",
+    "name": "بيجل",
+    "title": "Bagel with cream cheese.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bagel_with_cream_cheese.jpg",
+    "author": "Jeremy Keith",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "bakery-6",
+    "name": "مافن توت",
+    "title": "Blueberry muffin - GAIL's 2025-03-10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Blueberry_muffin_-_GAIL%27s_2025-03-10.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "breakfast-1",
+    "name": "شكشوكة",
+    "title": "Shakshuka by Calliopejen1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+    "author": "Calliopejen1",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "breakfast-2",
+    "name": "بان كيك",
+    "title": "Pancake stack 4.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pancake_stack_4.jpg",
+    "author": "Shisma",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "breakfast-3",
+    "name": "فرنش توست",
+    "title": "French toast 001.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:French_toast_001.jpg",
+    "author": "Ocdp",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "breakfast-4",
+    "name": "أومليت",
+    "title": "Omelette 1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Omelette_1.jpg",
+    "author": "Gaurav Dhwaj Khadka",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "breakfast-5",
+    "name": "وافل",
+    "title": "Belgian waffle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Belgian_waffle.jpg",
+    "author": "Anusha Shirly",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "breakfast-6",
+    "name": "فول مدمس",
+    "title": "Ful medames (arabic meal).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Ful_medames_(arabic_meal).jpg",
+    "author": "Abdullah Geelah",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "burgers-1",
+    "name": "برجر كلاسيك",
+    "title": "Big Mac hamburger.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Big_Mac_hamburger.jpg",
+    "author": "Evan-Amos",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "burgers-2",
+    "name": "تشيز برجر",
+    "title": "Best Cheeseburger ever (Unsplash).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Best_Cheeseburger_ever_(Unsplash).jpg",
+    "author": "Thomas Habr thomashabr",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "burgers-3",
+    "name": "برجر مشروم",
+    "title": "Double Mushroom Burger (10508489055).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Double_Mushroom_Burger_(10508489055).jpg",
+    "author": "Michele Frazier from USA",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "burgers-4",
+    "name": "برجر دجاج مقرمش",
+    "title": "Fried chicken Burger in Milan, Italy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fried_chicken_Burger_in_Milan,_Italy.jpg",
+    "author": "Pava",
+    "license": "CC BY-SA 3.0 it",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0/it/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "burgers-5",
+    "name": "برجر نباتي",
+    "title": "Fancy Veggie Burger and Fries - Joe's Burger House 2024-07-07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fancy_Veggie_Burger_and_Fries_-_Joe%27s_Burger_House_2024-07-07.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "burgers-6",
+    "name": "برجر سمك",
+    "title": "Burger King BK Big Fish sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burger_King_BK_Big_Fish_sandwich.jpg",
+    "author": "theimpulsivebuy",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "burgers-7",
+    "name": "سلايدرز",
+    "title": "A party tray of sliders at a restaurant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_party_tray_of_sliders_at_a_restaurant.jpg",
+    "author": "Prayitno / Thank you for (8 millions +) views from Los Angeles, USA",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "coffee-1",
+    "name": "كابتشينو",
+    "title": "Cappuccino and cookie.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_and_cookie.jpg",
+    "author": "TricksterWildcat",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "coffee-2",
+    "name": "لاتيه",
+    "title": "Caffe Latte cup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caffe_Latte_cup.jpg",
+    "author": "Maksym Kozlenko",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "coffee-3",
+    "name": "إسبريسو",
+    "title": "Cup of espresso 02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cup_of_espresso_02.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "coffee-4",
+    "name": "فلات وايت",
+    "title": "Flat white coffee with pretty feather pattern.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flat_white_coffee_with_pretty_feather_pattern.jpg",
+    "author": "GeorgeMichaelFarewell",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "coffee-5",
+    "name": "ماكياتو",
+    "title": "Espresso macchiato Chiang Mai.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Espresso_macchiato_Chiang_Mai.JPG",
+    "author": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "coffee-6",
+    "name": "قهوة تركي",
+    "title": "Turkish coffee in Novi Pazar (Serbia) 05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Turkish_coffee_in_Novi_Pazar_(Serbia)_05.jpg",
+    "author": "Miomir Magdevski",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "cold-1",
+    "name": "آيس لاتيه",
+    "title": "Iced Latte.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iced_Latte.jpg",
+    "author": "Dredre Lovee",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "cold-2",
+    "name": "قهوة مثلجة",
+    "title": "Iced coffee (Eiskaffee).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Iced_coffee_(Eiskaffee).jpg",
+    "author": "Anke Klitzing",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "cold-3",
+    "name": "ليمونادة",
+    "title": "Lemonade mason jar.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemonade_mason_jar.jpg",
+    "author": "Corn cheese",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "cold-4",
+    "name": "عصير برتقال",
+    "title": "Orange juice 1 edit1.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange_juice_1_edit1.jpg",
+    "author": "Agency of the United States Department of Agriculture\nEdited Version by: Arad",
+    "license": "Public domain",
+    "terms": "",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "cold-5",
+    "name": "ميلك شيك فراولة",
+    "title": "Strawberry Milkshake - Acme Cafe in Vancouver.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Strawberry_Milkshake_-_Acme_Cafe_in_Vancouver.jpg",
+    "author": "Vancouver Bites! from Vancouver, Canada",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "cold-6",
+    "name": "سموذي مانجو",
+    "title": "Fresh-mango-smoothie 01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fresh-mango-smoothie_01.jpg",
+    "author": "Vivekpat30",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pasta-1",
+    "name": "سباجيتي بولونيز",
+    "title": "Spaghetti Bolognese - Figaros, Brighton 2023-10-06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_-_Figaros,_Brighton_2023-10-06.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pasta-2",
+    "name": "بيني أرابياتا",
+    "title": "Penne Arrabbiata.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Penne_Arrabbiata.jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pasta-3",
+    "name": "فيتوتشيني ألفريدو",
+    "title": "Mario's fettuccine alfredo.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mario%27s_fettuccine_alfredo.jpg",
+    "author": "Brooks patty",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pasta-4",
+    "name": "لازانيا",
+    "title": "Meaty Lasagna 8of8 (8736299782).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Meaty_Lasagna_8of8_(8736299782).jpg",
+    "author": "Breville USA",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pasta-5",
+    "name": "مكرونة بيستو",
+    "title": "Pasta al pesto fatto in casa.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pasta_al_pesto_fatto_in_casa.jpg",
+    "author": "Marco Del Torchio 95",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pasta-6",
+    "name": "ماك آند تشيز",
+    "title": "Macaroni and cheese at The Smith Restaurant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Macaroni_and_cheese_at_The_Smith_Restaurant.jpg",
+    "author": "David Berkowitz from New York, NY, USA",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pizza-1",
+    "name": "مارجريتا",
+    "title": "Margherita pizza on plate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Margherita_pizza_on_plate.jpg",
+    "author": "Shisma",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pizza-2",
+    "name": "بيتزا خضار",
+    "title": "Vegetable pizza food.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable_pizza_food.jpg",
+    "author": "Waran R Samay",
+    "license": "CC BY 4.0",
+    "terms": "https://creativecommons.org/licenses/by/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pizza-3",
+    "name": "بيتزا بيبروني",
+    "title": "Spago - Pepperoni Pizza.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spago_-_Pepperoni_Pizza.jpg",
+    "author": "Calgary Reviews",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pizza-4",
+    "name": "بيتزا مشروم",
+    "title": "Mushroom pizza.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mushroom_pizza.jpg",
+    "author": "Swathi sri srinivasa raghavan",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pizza-5",
+    "name": "بيتزا الأجبان الأربعة",
+    "title": "Pizza quattro formaggi at restaurant, Chalk Farm Road, London.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza_quattro_formaggi_at_restaurant,_Chalk_Farm_Road,_London.jpg",
+    "author": "Ewan Munro from London, UK",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pizza-6",
+    "name": "كالزوني",
+    "title": "Wikimania 2016 Deryck day 0 - 07 calzone.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Wikimania_2016_Deryck_day_0_-_07_calzone.jpg",
+    "author": "Deryck Chan",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "pizza-7",
+    "name": "بيتزا مارينارا",
+    "title": "Pizza marinara.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pizza_marinara.jpg",
+    "author": "Peter Van den Bossche from Mechelen, Belgium",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "rice-1",
+    "name": "ريزوتو مشروم",
+    "title": "Mushroom Risotto (4789415965).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mushroom_Risotto_(4789415965).jpg",
+    "author": "Katrin Gilger",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "rice-2",
+    "name": "أرز بالخضار",
+    "title": "Vegetable fried rice from Kerala.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vegetable_fried_rice_from_Kerala.jpg",
+    "author": "Ganesh Mohan T",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "rice-3",
+    "name": "برياني دجاج",
+    "title": "Traditional chicken biryani.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Traditional_chicken_biryani.jpg",
+    "author": "Enigma410",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "rice-4",
+    "name": "كشري",
+    "title": "Egyptian Koshari.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Egyptian_Koshari.jpg",
+    "author": "Basma",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "rice-5",
+    "name": "باييا بحريات",
+    "title": "Seafood paella red.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Seafood_paella_red.jpg",
+    "author": "CNEcija12345",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "salads-1",
+    "name": "سلطة سيزر",
+    "title": "Caesar Salad - Purezza 2023-11-22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caesar_Salad_-_Purezza_2023-11-22.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "salads-2",
+    "name": "سلطة يونانية",
+    "title": "Greek salad and Tzatziki.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Greek_salad_and_Tzatziki.jpg",
+    "author": "Paasikivi",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "salads-3",
+    "name": "تبولة",
+    "title": "Flickr - cyclonebill - Tabbouleh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg",
+    "author": "cyclonebill",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "salads-4",
+    "name": "فتوش",
+    "title": "Fattoush mixed-salad.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fattoush_mixed-salad.jpg",
+    "author": "Arousing Appetites",
+    "license": "CC BY-SA 3.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/3.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "salads-5",
+    "name": "سلطة كابريزي",
+    "title": "Caprese salad (3124173496).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Caprese_salad_(3124173496).jpg",
+    "author": "Geoff Peters from Vancouver, BC, Canada",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "salads-6",
+    "name": "كول سلو",
+    "title": "Bowl'o'Coleslaw modified.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bowl%27o%27Coleslaw_modified.jpg",
+    "author": "Unknown",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sandwich-1",
+    "name": "دجاج مشوي",
+    "title": "Grilled Chicken Sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_Chicken_Sandwich.jpg",
+    "author": "Sirsendu.mohanta",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sandwich-2",
+    "name": "كلوب ساندوتش",
+    "title": "Club-sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Club-sandwich.jpg",
+    "author": "Memm",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sandwich-3",
+    "name": "جبنة مشوية",
+    "title": "Grilled cheese sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_cheese_sandwich.jpg",
+    "author": "Maggie Hoffman",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sandwich-4",
+    "name": "ساندوتش تونة",
+    "title": "Tuna olive and avocado sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tuna_olive_and_avocado_sandwich.jpg",
+    "author": "Richard Masoner",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sandwich-5",
+    "name": "ساندوتش بيض",
+    "title": "Egg salad sandwich - cropped.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Egg_salad_sandwich_-_cropped.jpg",
+    "author": "jill, jellidonut... whatever from Raleigh, NC, USA",
+    "license": "CC BY 2.5",
+    "terms": "https://creativecommons.org/licenses/by/2.5",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sandwich-6",
+    "name": "ساندوتش فلافل",
+    "title": "Falafel Sandwich at Utsunomiya.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Falafel_Sandwich_at_Utsunomiya.jpg",
+    "author": "Miyuki Meinaka",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sandwich-7",
+    "name": "بان مي",
+    "title": "Vietnamese Bánh mì (Banh Mi) Sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vietnamese_B%C3%A1nh_m%C3%AC_(Banh_Mi)_Sandwich.jpg",
+    "author": "Jimmy Chen",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sides-1",
+    "name": "بطاطس مقلية",
+    "title": "French fries with salt.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:French_fries_with_salt.jpg",
+    "author": "MichalPL",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sides-2",
+    "name": "بطاطس بالجبنة",
+    "title": "Chili Cheese Fries with fork.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chili_Cheese_Fries_with_fork.jpg",
+    "author": "Charles Severance",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sides-3",
+    "name": "حلقات بصل",
+    "title": "Onion Rings - Gourmet Burger Kitchen 2023-10-03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion_Rings_-_Gourmet_Burger_Kitchen_2023-10-03.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sides-4",
+    "name": "خبز بالثوم",
+    "title": "Garlic bread baguettes 2.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Garlic_bread_baguettes_2.jpg",
+    "author": "Infrogmation",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sides-5",
+    "name": "أصابع موزاريلا",
+    "title": "Mozzarella Sticks at Mobtown Ballroom.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mozzarella_Sticks_at_Mobtown_Ballroom.jpg",
+    "author": "Sdkb",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sides-6",
+    "name": "بطاطس ودجز",
+    "title": "Crispy golden potato wedges on a baking tray ready for serving at home.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Crispy_golden_potato_wedges_on_a_baking_tray_ready_for_serving_at_home.jpg",
+    "author": "Shixart1985",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "soups-1",
+    "name": "شوربة عدس",
+    "title": "Homemade Lentil Soup - Lavash 2025-02-10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "soups-2",
+    "name": "شوربة طماطم",
+    "title": "Tomato Soup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Tomato_Soup.jpg",
+    "author": "Hemantnew",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "soups-3",
+    "name": "شوربة مشروم",
+    "title": "Saizeriya cream of mushroom soup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Saizeriya_cream_of_mushroom_soup.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "soups-4",
+    "name": "شوربة مينستروني",
+    "title": "Minestrone soup.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Minestrone_soup.jpg",
+    "author": "Katrin Morenz from Aachen, Deutschland",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "soups-5",
+    "name": "شوربة بصل",
+    "title": "French Onion Soup, Applebee's.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:French_Onion_Soup,_Applebee%27s.jpg",
+    "author": "Jim G",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sweets-1",
+    "name": "براوني شوكولاتة",
+    "title": "Chocolate-brownie-hachatw.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate-brownie-hachatw.jpg",
+    "author": "JefferySAC",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sweets-2",
+    "name": "كوكيز",
+    "title": "Chocolate chip cookies on cutting board.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg",
+    "author": "Mshuang2",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sweets-3",
+    "name": "تشيز كيك",
+    "title": "Cheesecake with slice cut out.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheesecake_with_slice_cut_out.jpg",
+    "author": "Martin van Dam",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sweets-4",
+    "name": "تيراميسو",
+    "title": "Classic Italian Tiramisu-3 (29989504485).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_(29989504485).jpg",
+    "author": "Sharon Chen from Austin, United States",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sweets-5",
+    "name": "كريم كراميل",
+    "title": "Italian Creme Caramel.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Italian_Creme_Caramel.JPG",
+    "author": "BokuAlec",
+    "license": "CC BY-SA 3.0",
+    "terms": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sweets-6",
+    "name": "كيكة جزر",
+    "title": "Carrot cake slice and latte - Saltmarsh Farmhouse & Cafe 2024-12-19.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Carrot_cake_slice_and_latte_-_Saltmarsh_Farmhouse_%26_Cafe_2024-12-19.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "sweets-7",
+    "name": "بقلاوة",
+    "title": "Pistachio Baklava (23102093965).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pistachio_Baklava_(23102093965).jpg",
+    "author": "Willis Lam",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "tea-1",
+    "name": "شاي بالنعناع",
+    "title": "Mint tea in a glass (35948546).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mint_tea_in_a_glass_(35948546).jpg",
+    "author": "Check Out Cwdaly Com",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "tea-2",
+    "name": "شاي أخضر",
+    "title": "Green tea longjing in glass.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Green_tea_longjing_in_glass.jpg",
+    "author": "The Tea Guardian",
+    "license": "CC BY 3.0",
+    "terms": "https://creativecommons.org/licenses/by/3.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "tea-3",
+    "name": "شاي ماسالا",
+    "title": "Masala Chai.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Masala_Chai.jpg",
+    "author": "Ganesh Mohan T",
+    "license": "CC BY-SA 4.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/4.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "tea-4",
+    "name": "كركديه",
+    "title": "A glass of hibiscus tea 03 (cropped).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:A_glass_of_hibiscus_tea_03_(cropped).jpg",
+    "author": "claralieu",
+    "license": "CC BY 2.0",
+    "terms": "https://creativecommons.org/licenses/by/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "tea-5",
+    "name": "شاي بابونج",
+    "title": "Glass of chamomile tea.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_of_chamomile_tea.jpg",
+    "author": "Greg",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "wraps-1",
+    "name": "شاورما دجاج",
+    "title": "Chicken Shawarma Wrap - Lavash 2024-09-11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Shawarma_Wrap_-_Lavash_2024-09-11.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "wraps-2",
+    "name": "بوريتو",
+    "title": "Burrito al pastor - Bacalar QR.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Burrito_al_pastor_-_Bacalar_QR.jpg",
+    "author": "Bernard DUPONT",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "wraps-3",
+    "name": "كاساديا",
+    "title": "Quesadilla plate, New Orleans November 2016.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Quesadilla_plate,_New_Orleans_November_2016.jpg",
+    "author": "pelican from Tokyo, Japan",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "wraps-4",
+    "name": "تاكو سمك",
+    "title": "Fish tacos in Pittsburg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fish_tacos_in_Pittsburg.jpg",
+    "author": "Douglas Muth",
+    "license": "CC BY-SA 2.0",
+    "terms": "https://creativecommons.org/licenses/by-sa/2.0",
+    "changes": "Resized, WebP conversion"
+  },
+  {
+    "slug": "wraps-5",
+    "name": "دونر كباب",
+    "title": "Döner Kebab Wrap - What The Pitta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:D%C3%B6ner_Kebab_Wrap_-_What_The_Pitta.jpg",
+    "author": "Andy Li",
+    "license": "CC0",
+    "terms": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "changes": "Resized, WebP conversion"
+  }
+]

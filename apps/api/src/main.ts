@@ -6,6 +6,7 @@ import { SwaggerModule, DocumentBuilder } from "@nestjs/swagger";
 import { rateLimit } from "express-rate-limit";
 import { OrdersModule } from "./orders";
 import { AdminModule } from "./admin";
+import { menuImages } from "./menu-images";
 import { DatabaseErrors } from "./database-errors";
 import { db, include, restaurant } from "./store";
 @Controller("menu")
@@ -19,7 +20,7 @@ class Menu {
       }),
       db.category.findMany({ orderBy: { position: "asc" } }),
     ]);
-    return { products, categories };
+    return { products, categories, images: menuImages };
   }
 }
 @Controller("restaurant")

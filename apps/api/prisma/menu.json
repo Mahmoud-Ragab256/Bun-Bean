@@ -1,0 +1,632 @@
+[
+  {
+    "id": "burgers",
+    "name": "برجر",
+    "items": [
+      {
+        "name": "برجر كلاسيك",
+        "photo": "Hamburger",
+        "price": 145,
+        "description": "لحم بقري مشوي وخس وطماطم في خبز البرجر."
+      },
+      {
+        "name": "تشيز برجر",
+        "photo": "Cheeseburger",
+        "price": 155,
+        "description": "قطعة لحم مع شريحة جبن ذائبة ومخلل."
+      },
+      {
+        "name": "برجر مشروم",
+        "photo": "Mushroom burger",
+        "price": 165,
+        "description": "برجر لحم مع مشروم سوتيه وصوص كريمي."
+      },
+      {
+        "name": "برجر دجاج مقرمش",
+        "photo": "Chicken burger",
+        "price": 140,
+        "description": "دجاج مقرمش مع الخس والمايونيز."
+      },
+      {
+        "name": "برجر نباتي",
+        "photo": "Veggie burger",
+        "price": 135,
+        "description": "قرص خضار وبقول مع طماطم وطحينة."
+      },
+      {
+        "name": "برجر سمك",
+        "photo": "Fish burger",
+        "price": 150,
+        "description": "فيليه سمك مقرمش مع صوص التارتار."
+      },
+      {
+        "name": "سلايدرز",
+        "photo": "Slider hamburgers",
+        "price": 170,
+        "description": "ثلاثة ساندوتشات برجر صغيرة للمشاركة."
+      }
+    ]
+  },
+  {
+    "id": "sandwich",
+    "name": "ساندوتشات",
+    "items": [
+      {
+        "name": "دجاج مشوي",
+        "photo": "Grilled chicken sandwich",
+        "price": 110,
+        "description": "شرائح دجاج مشوي وخضار في خبز محمص."
+      },
+      {
+        "name": "كلوب ساندوتش",
+        "photo": "Club sandwich",
+        "price": 120,
+        "description": "طبقات توست مع دجاج وخس وطماطم."
+      },
+      {
+        "name": "جبنة مشوية",
+        "photo": "Grilled cheese sandwich",
+        "price": 130,
+        "description": "توست ذهبي محشو بجبنة سايحة."
+      },
+      {
+        "name": "ساندوتش تونة",
+        "photo": "Tuna sandwich",
+        "price": 105,
+        "description": "تونة مع مايونيز وليمون في خبز طري."
+      },
+      {
+        "name": "ساندوتش بيض",
+        "photo": "Egg salad sandwich",
+        "price": 85,
+        "description": "بيض مسلوق مفروم مع خردل خفيف."
+      },
+      {
+        "name": "ساندوتش فلافل",
+        "photo": "Falafel sandwich",
+        "price": 70,
+        "description": "فلافل ساخنة مع طحينة وسلطة."
+      },
+      {
+        "name": "بان مي",
+        "photo": "Banh mi sandwich",
+        "price": 130,
+        "description": "باجيت مقرمش مع دجاج ومخلل جزر."
+      }
+    ]
+  },
+  {
+    "id": "pizza",
+    "name": "بيتزا",
+    "items": [
+      {
+        "name": "مارجريتا",
+        "photo": "Pizza Margherita",
+        "price": 155,
+        "description": "طماطم وموزاريلا وأوراق ريحان."
+      },
+      {
+        "name": "بيتزا خضار",
+        "photo": "Vegetable pizza",
+        "price": 165,
+        "description": "خضار موسمي مع صلصة طماطم وموزاريلا."
+      },
+      {
+        "name": "بيتزا بيبروني",
+        "photo": "Pepperoni pizza",
+        "price": 175,
+        "description": "شرائح بيبروني بقري فوق طبقة الجبن."
+      },
+      {
+        "name": "بيتزا مشروم",
+        "photo": "Mushroom pizza",
+        "price": 175,
+        "description": "مشروم وزعتر فوق عجينة رقيقة."
+      },
+      {
+        "name": "بيتزا الأجبان الأربعة",
+        "photo": "Pizza quattro formaggi",
+        "price": 195,
+        "description": "أربعة أنواع من الجبن على قاعدة بيضاء."
+      },
+      {
+        "name": "كالزوني",
+        "photo": "Calzone",
+        "price": 180,
+        "description": "عجينة بيتزا مطوية على جبنة وصلصة."
+      },
+      {
+        "name": "بيتزا مارينارا",
+        "photo": "Pizza marinara",
+        "price": 145,
+        "description": "طماطم وثوم وأوريجانو وزيت زيتون."
+      }
+    ]
+  },
+  {
+    "id": "sides",
+    "name": "مقبلات",
+    "items": [
+      {
+        "name": "بطاطس مقلية",
+        "photo": "French fries",
+        "price": 55,
+        "description": "أصابع بطاطس مقلية مع ملح خفيف."
+      },
+      {
+        "name": "بطاطس بالجبنة",
+        "photo": "Cheese fries",
+        "price": 65,
+        "description": "بطاطس ساخنة مغطاة بصوص جبنة."
+      },
+      {
+        "name": "حلقات بصل",
+        "photo": "Onion rings",
+        "price": 70,
+        "description": "شرائح بصل مقرمشة بقشرة ذهبية."
+      },
+      {
+        "name": "خبز بالثوم",
+        "photo": "Garlic bread",
+        "price": 60,
+        "description": "خبز محمص بالثوم والزبدة والبقدونس."
+      },
+      {
+        "name": "أصابع موزاريلا",
+        "photo": "Mozzarella sticks",
+        "price": 85,
+        "description": "موزاريلا مقلية مع صوص طماطم جانبي."
+      },
+      {
+        "name": "بطاطس ودجز",
+        "photo": "Potato wedges",
+        "price": 65,
+        "description": "قطع بطاطس بقشرها مع بابريكا."
+      }
+    ]
+  },
+  {
+    "id": "coffee",
+    "name": "قهوة ساخنة",
+    "items": [
+      {
+        "name": "كابتشينو",
+        "photo": "Cappuccino",
+        "price": 65,
+        "description": "إسبريسو مع حليب مبخر وطبقة رغوة."
+      },
+      {
+        "name": "لاتيه",
+        "photo": "Caffe latte",
+        "price": 75,
+        "description": "إسبريسو وحليب ناعم في كوب كبير."
+      },
+      {
+        "name": "إسبريسو",
+        "photo": "Espresso coffee cup",
+        "price": 85,
+        "description": "جرعة قهوة مركزة بطبقة كريما."
+      },
+      {
+        "name": "فلات وايت",
+        "photo": "Flat white coffee",
+        "price": 80,
+        "description": "إسبريسو مزدوج مع رغوة حليب خفيفة."
+      },
+      {
+        "name": "ماكياتو",
+        "photo": "Espresso macchiato",
+        "price": 65,
+        "description": "إسبريسو تعلوه لمسة من رغوة الحليب."
+      },
+      {
+        "name": "قهوة تركي",
+        "photo": "Turkish coffee cup",
+        "price": 55,
+        "description": "بن ناعم يُحضّر على نار هادئة."
+      }
+    ]
+  },
+  {
+    "id": "cold",
+    "name": "مشروبات باردة",
+    "items": [
+      {
+        "name": "آيس لاتيه",
+        "photo": "Iced latte",
+        "price": 80,
+        "description": "إسبريسو مع حليب بارد وثلج."
+      },
+      {
+        "name": "قهوة مثلجة",
+        "photo": "Iced coffee",
+        "price": 90,
+        "description": "قهوة مبردة تقدم فوق الثلج."
+      },
+      {
+        "name": "ليمونادة",
+        "photo": "Lemonade glass",
+        "price": 55,
+        "description": "عصير ليمون مع ماء بارد وسكر."
+      },
+      {
+        "name": "عصير برتقال",
+        "photo": "Orange juice glass",
+        "price": 60,
+        "description": "عصير برتقال يقدم بارداً."
+      },
+      {
+        "name": "ميلك شيك فراولة",
+        "photo": "Strawberry milkshake",
+        "price": 90,
+        "description": "فراولة مخفوقة مع حليب وآيس كريم."
+      },
+      {
+        "name": "سموذي مانجو",
+        "photo": "Mango smoothie",
+        "price": 85,
+        "description": "مانجو مخفوقة بقوام كثيف."
+      }
+    ]
+  },
+  {
+    "id": "sweets",
+    "name": "حلويات",
+    "items": [
+      {
+        "name": "براوني شوكولاتة",
+        "photo": "Chocolate brownie",
+        "price": 75,
+        "description": "مربع براوني غني بالكاكاو."
+      },
+      {
+        "name": "كوكيز",
+        "photo": "Chocolate chip cookie",
+        "price": 85,
+        "description": "كوكيز بالزبدة وقطع الشوكولاتة."
+      },
+      {
+        "name": "تشيز كيك",
+        "photo": "Cheesecake slice",
+        "price": 110,
+        "description": "كريمة جبن على قاعدة بسكويت."
+      },
+      {
+        "name": "تيراميسو",
+        "photo": "Tiramisu",
+        "price": 120,
+        "description": "بسكويت بالقهوة وكريمة ماسكربوني وكاكاو."
+      },
+      {
+        "name": "كريم كراميل",
+        "photo": "Creme caramel",
+        "price": 75,
+        "description": "كاسترد بارد مع صوص كراميل."
+      },
+      {
+        "name": "كيكة جزر",
+        "photo": "Carrot cake slice",
+        "price": 95,
+        "description": "كيكة جزر بالقرفة وطبقة كريمة جبن."
+      },
+      {
+        "name": "بقلاوة",
+        "photo": "Baklava pistachio",
+        "price": 85,
+        "description": "رقائق بقلاوة محشوة بالفستق."
+      }
+    ]
+  },
+  {
+    "id": "pasta",
+    "name": "باستا",
+    "items": [
+      {
+        "name": "سباجيتي بولونيز",
+        "photo": "Spaghetti bolognese",
+        "price": 160,
+        "description": "سباجيتي مع صلصة اللحم والطماطم."
+      },
+      {
+        "name": "بيني أرابياتا",
+        "photo": "Penne arrabbiata",
+        "price": 135,
+        "description": "بيني مع طماطم وثوم وفلفل حار."
+      },
+      {
+        "name": "فيتوتشيني ألفريدو",
+        "photo": "Fettuccine Alfredo",
+        "price": 165,
+        "description": "شرائط مكرونة مع زبدة وبارميزان."
+      },
+      {
+        "name": "لازانيا",
+        "photo": "Lasagna",
+        "price": 175,
+        "description": "طبقات مكرونة وبشاميل وصلصة لحم."
+      },
+      {
+        "name": "مكرونة بيستو",
+        "photo": "Pasta pesto",
+        "price": 150,
+        "description": "مكرونة مع ريحان وزيت زيتون وجبن."
+      },
+      {
+        "name": "ماك آند تشيز",
+        "photo": "Macaroni and cheese",
+        "price": 140,
+        "description": "مكرونة قصيرة مع صوص شيدر."
+      }
+    ]
+  },
+  {
+    "id": "salads",
+    "name": "سلطات",
+    "items": [
+      {
+        "name": "سلطة سيزر",
+        "photo": "Caesar salad",
+        "price": 115,
+        "description": "خس روماني وبارميزان وخبز محمص."
+      },
+      {
+        "name": "سلطة يونانية",
+        "photo": "Greek salad",
+        "price": 105,
+        "description": "خيار وطماطم وزيتون وجبنة فيتا."
+      },
+      {
+        "name": "تبولة",
+        "photo": "Tabbouleh",
+        "price": 80,
+        "description": "بقدونس مفروم مع برغل وليمون."
+      },
+      {
+        "name": "فتوش",
+        "photo": "Fattoush",
+        "price": 85,
+        "description": "خضار مقرمش وسماق وخبز محمص."
+      },
+      {
+        "name": "سلطة كابريزي",
+        "photo": "Caprese salad",
+        "price": 120,
+        "description": "شرائح طماطم وموزاريلا وريحان."
+      },
+      {
+        "name": "كول سلو",
+        "photo": "Coleslaw",
+        "price": 55,
+        "description": "كرنب وجزر مبشور مع تتبيلة كريمية."
+      }
+    ]
+  },
+  {
+    "id": "breakfast",
+    "name": "فطار",
+    "items": [
+      {
+        "name": "شكشوكة",
+        "photo": "Shakshuka",
+        "price": 95,
+        "description": "بيض مطهو في صلصة طماطم وفلفل."
+      },
+      {
+        "name": "بان كيك",
+        "photo": "Pancake stack",
+        "price": 90,
+        "description": "فطائر طرية تقدم مع شراب حلو."
+      },
+      {
+        "name": "فرنش توست",
+        "photo": "French toast",
+        "price": 95,
+        "description": "توست محمر بالبيض والحليب والقرفة."
+      },
+      {
+        "name": "أومليت",
+        "photo": "Omelette",
+        "price": 80,
+        "description": "بيض مخفوق مطوي مع رشة أعشاب."
+      },
+      {
+        "name": "وافل",
+        "photo": "Belgian waffle",
+        "price": 95,
+        "description": "وافل بلجيكي ذهبي بحواف مقرمشة."
+      },
+      {
+        "name": "فول مدمس",
+        "photo": "Ful medames",
+        "price": 65,
+        "description": "فول دافئ مع كمون وليمون وزيت."
+      }
+    ]
+  },
+  {
+    "id": "bakery",
+    "name": "مخبوزات",
+    "items": [
+      {
+        "name": "كرواسون زبدة",
+        "photo": "Butter croissant",
+        "price": 65,
+        "description": "عجينة مورقة بالزبدة."
+      },
+      {
+        "name": "بان أو شوكولا",
+        "photo": "Pain au chocolat",
+        "price": 75,
+        "description": "معجنات مورقة بقلب من الشوكولاتة."
+      },
+      {
+        "name": "رول قرفة",
+        "photo": "Cinnamon roll",
+        "price": 80,
+        "description": "لفافة طرية بحشوة سكر وقرفة."
+      },
+      {
+        "name": "بريتزل",
+        "photo": "Soft pretzel",
+        "price": 65,
+        "description": "خبز معقود بحبات ملح خشن."
+      },
+      {
+        "name": "بيجل",
+        "photo": "Bagel bread",
+        "price": 60,
+        "description": "خبز دائري بقشرة متماسكة."
+      },
+      {
+        "name": "مافن توت",
+        "photo": "Blueberry muffin",
+        "price": 75,
+        "description": "مافن طري بحبات التوت الأزرق."
+      }
+    ]
+  },
+  {
+    "id": "soups",
+    "name": "شوربة",
+    "items": [
+      {
+        "name": "شوربة عدس",
+        "photo": "Lentil soup",
+        "price": 65,
+        "description": "عدس مطهو مع جزر وبصل وكمون."
+      },
+      {
+        "name": "شوربة طماطم",
+        "photo": "Tomato soup",
+        "price": 70,
+        "description": "طماطم مطهوة مع ثوم وريحان."
+      },
+      {
+        "name": "شوربة مشروم",
+        "photo": "Cream of mushroom soup",
+        "price": 85,
+        "description": "مشروم مفروم في شوربة كريمية."
+      },
+      {
+        "name": "شوربة مينستروني",
+        "photo": "Minestrone soup",
+        "price": 80,
+        "description": "خضار وفاصوليا ومكرونة صغيرة."
+      },
+      {
+        "name": "شوربة بصل",
+        "photo": "French onion soup",
+        "price": 95,
+        "description": "بصل مكرمل ومرق مع خبز بالجبنة."
+      }
+    ]
+  },
+  {
+    "id": "rice",
+    "name": "أطباق الأرز",
+    "items": [
+      {
+        "name": "ريزوتو مشروم",
+        "photo": "Mushroom risotto",
+        "price": 160,
+        "description": "أرز كريمي مع مشروم وجبن مبشور."
+      },
+      {
+        "name": "أرز بالخضار",
+        "photo": "Vegetable fried rice",
+        "price": 115,
+        "description": "أرز مقلي مع خضار مقطع."
+      },
+      {
+        "name": "برياني دجاج",
+        "photo": "Chicken biryani",
+        "price": 180,
+        "description": "أرز بسمتي متبل مع قطع دجاج."
+      },
+      {
+        "name": "كشري",
+        "photo": "Koshari",
+        "price": 80,
+        "description": "أرز وعدس ومكرونة وبصل مقرمش."
+      },
+      {
+        "name": "باييا بحريات",
+        "photo": "Seafood paella",
+        "price": 210,
+        "description": "أرز بالزعفران مع تشكيلة بحريات."
+      }
+    ]
+  },
+  {
+    "id": "wraps",
+    "name": "راب وتاكو",
+    "items": [
+      {
+        "name": "شاورما دجاج",
+        "photo": "Chicken shawarma wrap",
+        "price": 125,
+        "description": "شرائح دجاج متبلة مع ثومية ومخلل."
+      },
+      {
+        "name": "بوريتو",
+        "photo": "Burrito",
+        "price": 155,
+        "description": "تورتيلا ملفوفة حول أرز وفاصوليا ولحم."
+      },
+      {
+        "name": "كاساديا",
+        "photo": "Quesadilla",
+        "price": 140,
+        "description": "تورتيلا محمرة ومحشوة بالجبن."
+      },
+      {
+        "name": "تاكو سمك",
+        "photo": "Fish tacos",
+        "price": 150,
+        "description": "سمك مع كرنب وليمون داخل تورتيلا."
+      },
+      {
+        "name": "دونر كباب",
+        "photo": "Doner kebab wrap",
+        "price": 145,
+        "description": "شرائح لحم متبلة مع بصل وصوص زبادي."
+      }
+    ]
+  },
+  {
+    "id": "tea",
+    "name": "شاي وأعشاب",
+    "items": [
+      {
+        "name": "شاي بالنعناع",
+        "photo": "Mint tea glass",
+        "price": 40,
+        "description": "أوراق نعناع مع شاي ساخن."
+      },
+      {
+        "name": "شاي أخضر",
+        "photo": "Green tea cup",
+        "price": 45,
+        "description": "أوراق شاي أخضر منقوعة برفق."
+      },
+      {
+        "name": "شاي ماسالا",
+        "photo": "Masala chai",
+        "price": 65,
+        "description": "شاي بالحليب والحبهان والقرفة."
+      },
+      {
+        "name": "كركديه",
+        "photo": "Hibiscus tea",
+        "price": 50,
+        "description": "منقوع زهور الكركديه بطعمه الحامض."
+      },
+      {
+        "name": "شاي بابونج",
+        "photo": "Chamomile tea",
+        "price": 50,
+        "description": "زهور بابونج منقوعة في ماء ساخن."
+      }
+    ]
+  }
+]

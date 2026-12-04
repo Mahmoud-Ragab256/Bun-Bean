@@ -19,6 +19,14 @@ const en: Record<string, string> = {
   coffee: "HOT COFFEE",
   cold: "COLD DRINKS",
   sweets: "DESSERTS",
+  pasta: "PASTA",
+  salads: "SALADS",
+  breakfast: "BREAKFAST",
+  bakery: "BAKERY",
+  soups: "SOUPS",
+  rice: "RICE",
+  wraps: "WRAPS & TACOS",
+  tea: "TEA",
 };
 export function Photo({ src, alt }: { src: string; alt: string }) {
   return (
@@ -197,19 +205,15 @@ export function MenuPage() {
     </section>
   );
 }
-export function Info({ about = false }: { about?: boolean }) {
+export function Contact() {
   const r = useConfig().data;
   return (
     <section className="info">
       <Photo src="/food/coffee.jpg" alt="قهوة الفرع" />
       <div>
         <small>BUN & BEAN</small>
-        <h1>{about ? "عن المطعم" : "تواصل معنا"}</h1>
-        <p>
-          {about
-            ? "مطعم وكافيه تجريبي في القاهرة. المنيو بيجمع الأكل المريح والقهوة في مكان واحد."
-            : "للاستلام من الفرع أو الاستفسار عن طلبك."}
-        </p>
+        <h1>تواصل معنا</h1>
+        <p>للاستلام من الفرع أو الاستفسار عن طلبك.</p>
         <h3>
           <MapPin /> {r?.address}
         </h3>
@@ -252,6 +256,17 @@ export function Info({ about = false }: { about?: boolean }) {
                     .join(" – ")}
           </p>
         ))}
+        <h3>مناطق التوصيل</h3>
+        <ul className="zone-list">
+          {r?.zones
+            .filter((z) => z.active)
+            .map((z) => (
+              <li key={z.id}>
+                {z.name}
+                <strong>{money(z.fee)}</strong>
+              </li>
+            ))}
+        </ul>
         <Link className="btn" href="/menu">
           استكشف المنيو
         </Link>

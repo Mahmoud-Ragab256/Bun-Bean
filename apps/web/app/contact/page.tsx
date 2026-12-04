@@ -1,1 +1,1 @@
-export { Info as default } from "../catalog";
+export { Contact as default } from "../catalog";

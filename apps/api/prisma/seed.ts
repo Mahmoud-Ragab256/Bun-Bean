@@ -2,64 +2,7 @@ import "dotenv/config";
 import { PrismaClient } from "@prisma/client";
 import { hash } from "bcryptjs";
 const db = new PrismaClient();
-const groups = [
-  [
-    "burgers",
-    "برجر",
-    "برجر كلاسيك|تشيز برجر|برجر مشروم",
-    "لحم مشوي مع خس مقرمش وصوص البيت",
-    145,
-    "photo-1568901346375-23c9450c58cd",
-  ],
-  [
-    "sandwich",
-    "ساندوتشات",
-    "دجاج مشوي|كلوب ساندوتش|جبنة مشوية",
-    "خبز محمص وحشوة دافئة مع خضار طازج",
-    110,
-    "photo-1528735602780-2552fd46c7af",
-  ],
-  [
-    "pizza",
-    "بيتزا",
-    "مارجريتا|بيتزا خضار|بيتزا بيبروني",
-    "عجينة رقيقة وصلصة طماطم وموزاريلا",
-    155,
-    "photo-1574071318508-1cdbab80d002",
-  ],
-  [
-    "sides",
-    "مقبلات",
-    "بطاطس مقلية|بطاطس بالجبنة",
-    "بطاطس ذهبية مع رشة ملح وصوص جانبي",
-    55,
-    "photo-1573080496219-bb080dd4f877",
-  ],
-  [
-    "coffee",
-    "قهوة ساخنة",
-    "كابتشينو|لاتيه|إسبريسو",
-    "بن محمص وطحنة طازجة لكل كوب",
-    65,
-    "photo-1509042239860-f550ce710b93",
-  ],
-  [
-    "cold",
-    "مشروبات باردة",
-    "آيس لاتيه|قهوة مثلجة",
-    "قهوة باردة تقدم مع مكعبات الثلج",
-    80,
-    "photo-1461023058943-07fcbe16d735",
-  ],
-  [
-    "sweets",
-    "حلويات",
-    "براوني شوكولاتة|كوكيز",
-    "حلوى مخبوزة بطعم الشوكولاتة الغني",
-    75,
-    "photo-1606313564200-e75d5e30476c",
-  ],
-];
+import groups from "./menu.json";
 async function seed() {
   const { ADMIN_EMAIL, ADMIN_PASSWORD } = process.env;
   if (!ADMIN_EMAIL || !ADMIN_PASSWORD || ADMIN_PASSWORD.length < 12)
@@ -87,6 +30,14 @@ async function seed() {
   for (const [id, name, fee] of [
     ["heliopolis", "مصر الجديدة", 2500],
     ["nasr", "مدينة نصر", 3500],
+    ["almaza", "ألماظة", 2000],
+    ["ard-el-golf", "أرض الجولف", 2500],
+    ["sheraton", "مساكن شيراتون", 3000],
+    ["nozha", "النزهة الجديدة", 3500],
+    ["abbassia", "العباسية", 4000],
+    ["hadayek-el-kobba", "حدائق القبة", 4000],
+    ["ain-shams", "عين شمس", 4500],
+    ["tagamoa", "التجمع الأول", 6000],
   ] as const)
     await db.zone.upsert({
       where: { id },
@@ -94,15 +45,21 @@ async function seed() {
       create: { id, name, fee },
     });
   for (const [position, group] of groups.entries()) {
-    const [id, category, names, description, base] = group.map(String);
+    const { id, name: category, items } = group;
     await db.category.upsert({
       where: { id },
       update: {},
       create: { id, name: category, position },
     });
-    for (const [i, name] of names.split("|").entries()) {
+    for (const [i, item] of items.entries()) {
+      const { name, description } = item;
       const slug = id + "-" + (i + 1),
-        price = (Number(base) + i * 10) * 100;
+        price = item.price * 100;
+      const image = "/food/menu/" + slug + ".webp";
+      await db.product.updateMany({
+        where: { slug, image: "/food/" + id + ".jpg" },
+        data: { image },
+      });
       await db.product.upsert({
         where: { slug },
         update: {},
@@ -110,7 +67,7 @@ async function seed() {
           slug,
           name,
           description,
-          image: "/food/" + id + ".jpg",
+          image,
           price,
           categoryId: id,
           featured: i === 0,
