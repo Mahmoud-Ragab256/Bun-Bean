@@ -1,1 +1,1 @@
-export {Cart as default} from '../shopping'
+export { Cart as default } from "../shopping";

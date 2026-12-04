@@ -1,1 +1,1 @@
-export {Home as default} from './catalog'
+export { Home as default } from "./catalog";

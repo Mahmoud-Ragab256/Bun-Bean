@@ -1,1 +1,1 @@
-export {Checkout as default} from '../shopping'
+export { Checkout as default } from "../shopping";

@@ -1,1 +1,1 @@
-export {MenuPage as default} from '../catalog'
+export { MenuPage as default } from "../catalog";
