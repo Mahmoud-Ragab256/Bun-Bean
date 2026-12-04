@@ -205,7 +205,10 @@ class Admin {
       sales: today
         .filter((o) => o.status === "completed")
         .reduce((s, o) => s + o.total, 0),
-      recent: orders.slice(0, 8),
+      recent: await db.order.findMany({
+        orderBy: { createdAt: "desc" },
+        take: 8,
+      }),
     };
   }
   @Get("orders") orders(@Query() q: Record<string, string>) {
@@ -302,5 +305,7 @@ class Admin {
     return { ok: true };
   }
 }
-@Module({ controllers: [Auth, Admin], providers: [Guard] })
+@Module({ controllers: [Auth], providers: [Guard], exports: [Guard] })
+class AuthModule {}
+@Module({ imports: [AuthModule], controllers: [Admin] })
 export class AdminModule {}

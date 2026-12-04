@@ -59,6 +59,21 @@ export type Order = {
     note: string;
   }[];
 };
+export function todayHours(config: Config) {
+  const weekday = new Intl.DateTimeFormat("en-US", {
+    weekday: "short",
+    timeZone: config.timezone,
+  }).format(new Date());
+  const day = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"].indexOf(
+    weekday,
+  );
+  const h = config.hours.find((row) => row.day === day);
+  if (!h || h.start === h.end) return "مغلق اليوم";
+  if (h.start === 0 && h.end === 1440) return "مفتوح ٢٤ ساعة";
+  const time = (n: number) =>
+    Math.floor(n / 60) + ":" + String(n % 60).padStart(2, "0");
+  return "اليوم " + time(h.start) + " – " + time(h.end);
+}
 export const money = (n: number) =>
   new Intl.NumberFormat("ar-EG", {
     style: "currency",

@@ -10,7 +10,7 @@ import {
   MapPin,
   Clock3,
 } from "lucide-react";
-import { useMenu, useConfig, Product, money } from "./data";
+import { useMenu, useConfig, Product, money, todayHours } from "./data";
 const en: Record<string, string> = {
   burgers: "BURGERS",
   sandwich: "SANDWICHES",
@@ -140,7 +140,7 @@ export function Home() {
         <p>برجر على الشواية، بيتزا من الفرن، وقهوة نطحنها مع كل طلب.</p>
         <p>
           <MapPin size={16} /> {r?.address} ·{" "}
-          <Link href="/contact">مواعيد الفرع</Link>
+          <Link href="/contact">{r ? todayHours(r) : "مواعيد الفرع"}</Link>
         </p>
         <Link className="btn" href="/menu">
           اطلب دلوقتي ←

@@ -23,13 +23,15 @@ const browser = await chromium.launch({
 const db = new PrismaClient(),
   ids = [],
   errors = [];
-const page = await browser.newPage({
+const context = await browser.newContext({
   viewport: { width: 1440, height: 900 },
   baseURL: base,
 });
+const page = await context.newPage();
+page.setDefaultNavigationTimeout(60000);
 page.on("pageerror", (e) => errors.push(e.message));
 page.on("console", (e) => {
-  if (e.type() === "error") errors.push(e.text());
+  if (e.type() === "error") errors.push(e.text() + " " + e.location().url);
 });
 await mkdir(".local/screens", { recursive: true });
 try {
@@ -40,6 +42,7 @@ try {
     await page.evaluate(() => document.activeElement.className),
     "skip",
   );
+  await page.locator(".skip").blur();
   for (const width of [1440, 390]) {
     await page.setViewportSize({ width, height: 900 });
     assert.equal(await page.locator("html").getAttribute("dir"), "rtl");

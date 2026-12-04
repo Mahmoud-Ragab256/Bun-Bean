@@ -4,7 +4,7 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import { ShoppingBag, Menu, X, Sandwich } from "lucide-react";
 import { usePathname } from "next/navigation";
-import { useCart, useConfig } from "./data";
+import { useCart, useConfig, todayHours } from "./data";
 import { MotionConfig } from "motion/react";
 export function Brand() {
   return (
@@ -73,7 +73,7 @@ function Frame({ children }: { children: React.ReactNode }) {
         <span>
           {r?.address} · <bdi>{r?.phone}</bdi>
         </span>
-        <Link href="/contact">مواعيد العمل</Link>
+        <Link href="/contact">{r ? todayHours(r) : "مواعيد العمل"}</Link>
         <Link href="/menu">المنيو</Link>
         <small>مشروع تجريبي</small>
       </footer>

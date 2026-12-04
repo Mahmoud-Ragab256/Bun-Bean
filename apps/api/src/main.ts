@@ -6,6 +6,7 @@ import { SwaggerModule, DocumentBuilder } from "@nestjs/swagger";
 import { rateLimit } from "express-rate-limit";
 import { OrdersModule } from "./orders";
 import { AdminModule } from "./admin";
+import { DatabaseErrors } from "./database-errors";
 import { db, include, restaurant } from "./store";
 @Controller("menu")
 class Menu {
@@ -36,6 +37,7 @@ class App {}
 async function start() {
   const app = await NestFactory.create(App);
   app.setGlobalPrefix("api");
+  app.useGlobalFilters(new DatabaseErrors());
   app.enableCors({ origin: process.env.WEB_ORIGIN, credentials: true });
   app.use("/api/orders", rateLimit({ windowMs: 60000, limit: 100 }));
   app.use("/api/auth/login", rateLimit({ windowMs: 60000, limit: 10 }));

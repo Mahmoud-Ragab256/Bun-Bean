@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
@@ -157,27 +158,36 @@ export function Cart() {
         <Empty />
       ) : (
         <>
-          {lines.map((l, i) => (
-            <article className="cartline" key={lineKey(l)}>
-              <Photo src={l.image} alt="" />
-              <div>
-                <h3>{l.name}</h3>
-                <p>
-                  {l.options} {l.note}
-                </p>
-                <strong>{money(l.unit * l.quantity)}</strong>
-              </div>
-              <Step
-                value={l.quantity}
-                set={(quantity) =>
-                  save(lines.map((x, j) => (i === j ? { ...x, quantity } : x)))
-                }
-              />
-              <button onClick={() => save(lines.filter((_, j) => i !== j))}>
-                إزالة
-              </button>
-            </article>
-          ))}
+          <AnimatePresence>
+            {lines.map((l, i) => (
+              <motion.article
+                exit={{ opacity: 0, x: 8 }}
+                transition={{ duration: 0.18 }}
+                className="cartline"
+                key={lineKey(l)}
+              >
+                <Photo src={l.image} alt="" />
+                <div>
+                  <h3>{l.name}</h3>
+                  <p>
+                    {l.options} {l.note}
+                  </p>
+                  <strong>{money(l.unit * l.quantity)}</strong>
+                </div>
+                <Step
+                  value={l.quantity}
+                  set={(quantity) =>
+                    save(
+                      lines.map((x, j) => (i === j ? { ...x, quantity } : x)),
+                    )
+                  }
+                />
+                <button onClick={() => save(lines.filter((_, j) => i !== j))}>
+                  إزالة
+                </button>
+              </motion.article>
+            ))}
+          </AnimatePresence>
           <h2>
             المجموع {money(lines.reduce((s, l) => s + l.unit * l.quantity, 0))}
           </h2>
@@ -234,6 +244,7 @@ export function Checkout() {
     zone = r?.zones.find((z) => z.id === watch("zone") && z.active),
     fee = delivery ? zone?.fee || 0 : 0,
     subtotal = lines.reduce((s, l) => s + l.unit * l.quantity, 0);
+  const revisedPrices = new Map<string, number>();
   const problems = lines.flatMap((l) => {
     const p = m.data?.products.find((x) => x.id === l.product),
       v = p?.variants.find((x) => x.id === l.variant),
@@ -247,6 +258,7 @@ export function Checkout() {
     )
       return [l.name + " · الاختيارات غير متاحة، عدّل السلة"];
     const unit = (v?.price ?? p.price) + a.reduce((s, x) => s + x.price, 0);
+    if (unit !== l.unit) revisedPrices.set(lineKey(l), unit);
     return unit !== l.unit ? [l.name + " · السعر الحالي " + money(unit)] : [];
   });
   if (!lines.length)
@@ -395,6 +407,20 @@ export function Checkout() {
                 {s}
               </p>
             ))}
+          {revisedPrices.size > 0 && (
+            <button
+              onClick={() =>
+                save(
+                  lines.map((l) => ({
+                    ...l,
+                    unit: revisedPrices.get(lineKey(l)) ?? l.unit,
+                  })),
+                )
+              }
+            >
+              اعتماد الأسعار الجديدة
+            </button>
+          )}
           <Link href="/cart">تعديل السلة</Link>
         </aside>
       </div>
